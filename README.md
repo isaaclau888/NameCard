@@ -1,4 +1,4 @@
-[NameCard BOM - NameCard BOM.csv](https://github.com/user-attachments/files/36529170/NameCard.BOM.-.NameCard.BOM.csv)# NameCard
+# NameCard
 
 ## The name of your project
 NameCard
