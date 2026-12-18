@@ -4,7 +4,7 @@
 NameCard
 
 ## Description
-This is an NFC Business Card. It can get into my personal website where I linked my contacts. I decided to made it simple because I want let someone know who am I and where I come from. So that's why I made it. I could make this more better. And this is for Advent Day 3.
+This is an NFC Business Card. It can get into my personal website where I linked my contacts. I decided to made it simple because I want let someone know who am I and where I come from. TO be honest I could make this more better. And this is for Advent Day 3.
 
 ## A Bill of Materials (BOM): 
 https://github.com/isaaclau888/NameCard/blob/main/NameCard%20BOM%20-%20NameCard%20BOM.csv <p>
