@@ -7,16 +7,16 @@ NameCard
 It can get into my personal website where I linked my contacts. I decided to made it simple because I want let someone know who am I and where I come from. So that's why I made it. I could make this more better.
 
 ## A Bill of Materials (BOM): 
-C1	$0.0156
-D1	$0.0296
-R1	$0.003
-U1	$1.1002
-PCB Price	$2
-Setup Fee	$8.24
-Stencil	$1.55
-Extended components fee	$3.09
-SMT Assembly	$0.05
-Total Price	$16.08
+C1	$0.0156 <p>
+D1	$0.0296 <p>
+R1	$0.003 <p>
+U1	$1.1002 <p>
+PCB Price	$2 <p>
+Setup Fee	$8.24 <p>
+Stencil	$1.55 <p>
+Extended components fee	$3.09 <p>
+SMT Assembly	$0.05 <p>
+Total Price	$16.08 <p>
 
 ## Screenshots:
 <img width="675" height="510" alt="螢幕擷取畫面 2026-12-18 115101" src="https://github.com/user-attachments/assets/936dfe8f-ac1f-477e-adcb-7234fba1aab0" />
